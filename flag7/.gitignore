@@ -1,0 +1,33 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment/config files
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Original image backups created by ExifTool
+*_original
+
+# Generated challenge artifacts
+traffic.pcap
+network_evidence.zip
+
+# Temporary solver/test files
+solver_test/
+tmp/
+temp/
