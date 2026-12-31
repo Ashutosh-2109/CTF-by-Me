@@ -1,0 +1,3 @@
+Question
+
+A secret is hidden within this image. Can you follow the clues, uncover the hidden information, and retrieve the flag?
