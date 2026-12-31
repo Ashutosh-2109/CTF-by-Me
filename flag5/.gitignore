@@ -1,0 +1,56 @@
+# =========================
+# Python virtual environment
+# =========================
+venv/
+.venv/
+env/
+
+# =========================
+# Python cache
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# IDE / Editor files
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Temporary files
+# =========================
+*.tmp
+*.temp
+*.log
+
+# =========================
+# Test / temporary PCAPs
+# =========================
+# Uncomment these only if you don't want
+# test captures tracked by Git.
+#
+# tests/
+# artifacts/
+
+# =========================
+# Python build artifacts
+# =========================
+build/
+dist/
+*.egg-info/
+
+# =========================
+# Secrets / local config
+# =========================
+.env
+.env.*
